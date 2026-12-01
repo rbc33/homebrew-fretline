@@ -1,6 +1,6 @@
 cask "fretline" do
-  version "0.6.1"
-  sha256 "5e400e7c1c5077c8f298f1d5a8e842b19762b73d51ebe21b2d378700d641b106"
+  version "0.6.2"
+  sha256 "f7dbb86cd97a3beec7ed098ace08f7b07afbab4ffc6efd2c4aa41c1b94c9d29a"
 
   url "https://github.com/rbc33/Fretline/releases/download/v#{version}/Fretline-#{version}.dmg"
   name "Fretline"
